@@ -1,0 +1,343 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins",sans-serif;
+}
+body{
+    background-color: rgba(230, 230, 230, 0.62);
+}
+/*-------header-section-----------*/
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+    padding: 10px 18px;
+}
+.section-content{
+    margin: 0 auto;
+    padding: 0 20px;
+    max-width: 1300px;
+}
+header{
+   
+    width: 100%;
+    z-index: 5;
+    background-color: white;
+}
+header .navbar{
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar .nav-menu{
+    display: flex;
+    gap: 10px;
+}
+nav i{
+    display: none;
+}
+.nav-logo img{
+    width: 7rem;
+}
+.nav-btn{
+    color: white;
+    background-color: #75bf7a;
+    width: 10rem;
+    height: 3rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+.nav-btn:hover{
+    background-color: black;
+}
+.nav-link{
+    transition: 0.5s;
+}
+.nav-link:hover{
+    color: #75bf7a;
+}
+/*----------header-section-close-----------*/
+
+/*-------------hero-section-start---------*/
+.hero-section{
+    min-height: 100vh;
+}
+.hero-section .section-content{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: space-between;
+}
+
+.hero-section .hero-details h1{
+    font-size: 3.5rem;
+    line-height: 60px;
+
+
+}
+
+.hero-section .hero-details p{
+    margin-top: 8px;
+    max-width: 100%;
+    font-size: 1.7rem;
+}
+.hero-section .hero-details .button{
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+    padding: 18px 75px;
+    color: white;
+    border-radius: 5px;
+    background-color: black;
+    font-weight: 500;
+    transition: 0.5s;
+}
+.hero-section .hero-details .button:hover{
+    background-color: #75bf7a;
+}
+.hero-section .hero-details .buttons{
+    display: flex;
+    gap: 23px;
+    
+}
+.buttons a i{
+    font-size: 40px;
+}
+.search-menu{
+    background-color: #75bf7a;
+
+}
+.search-menu .search-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 36px;
+}
+.search-menu .search-content p{
+    font-size: 1.8rem;
+    color: white;
+}
+.search-menu .search-content .search-item{
+    display: flex;
+    gap: 15px;
+}
+.search-menu .search-content .item{
+     display: flex;
+    align-items: center;
+    padding: 15px 75px;
+    color: white;
+    border-radius: 5px;
+    font-weight: 500;
+}
+.search-menu .search-content .apply{
+    background-color: black;
+   /* padding: 15px 75px;*/
+    color: white;
+    transition: 0.5s;
+}
+.search-menu .search-content .apply:hover{
+    background-color: #718473;
+}
+/*-------------hero-section-end----------*/
+/*------------section-work--------------*/
+
+.section-work .work-items .work-headding h1{
+    font-size: 3rem;
+}
+.section-work .work-items .work-headding p{
+    font-size: 1.5rem;
+    color: #8a8a8a;
+}
+.section-work .work-items .work-headding{
+    text-align: center;
+}
+
+
+.section-work .work-items .phone .steps{
+    width: 4.5rem;
+}
+.section-work .work-items .phone p{
+    font-size: 1.4rem;
+    color: #8a8a8a;
+}
+.section-work .work-items .phone h3{
+    font-size: 1.6rem;
+}
+
+.phone{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.phone-left{
+    display: flex;
+    flex-direction: column;
+    text-align: end;
+}
+.phone-right{
+    display: flex;
+    flex-direction: column;
+}
+.section-work .work-items .work-lastheadding h1{
+    font-size: 3rem;
+    text-align: center;
+}
+
+
+/*-------------section-work-end----------*/
+
+
+/*-----------------section-benifite-------*/
+.section-benifite{
+    display: flex;
+    flex-direction: column;
+    min-height: 150vh;
+    gap: 55px;
+}
+.section-benifite .benifite-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 24px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 28px 40px;
+    
+}
+
+.section-benifite .benifite-content .benefite-details h1{
+    font-size: 3rem;
+    line-height: 60px;
+}
+.section-benifite .benifite-content .benefite-details p{
+    font-size: 1.5rem;
+    max-width: 100%;
+    color: gray;
+}
+.section-benifite .benifite-content .benefite-details .span{
+    font-size: 3.5rem;
+}
+
+span{
+    color: #75bf7a;
+}
+/*--------------footer---------*/
+
+.footer-section .footer-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 36px;
+    gap: 45px;
+    background-color: white;
+}
+
+
+.footer-section .footer-content .button{
+    display: flex;
+    align-items: center;
+    padding: 15px 31px;
+    color: white;
+    border-radius: 5px;
+    background-color: black;
+    font-weight: 500;
+    transition: 0.5s;
+}
+.footer-section .footer-content .footer-details{
+    text-align: center;
+}
+.footer-section .footer-content .button:hover{
+    background-color: #75bf7a;
+}
+.footer-section .footer-content .buttons{
+    display: flex;
+    gap: 23px;
+    
+}
+
+footer{
+    text-align: center;
+    color: #75bf7a;
+    min-height: 5rem;
+}
+/*-------------media-qeori------*/
+
+@media screen and (max-width: 900px) {
+    .navbar .nav-menu{
+        display: block;
+        position: fixed;
+        left: -300px;
+        top: 0;
+        width: 300px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 50px;
+        background: #8a8a8a;
+    }
+    nav i{
+        display: block;
+        position: absolute;
+        right: 30px;
+        top: 30px;
+        font-size: 1.3rem;
+    }
+
+    .navbar .nav-menu .nav-link{
+        display: block;
+        margin-top: 17px;
+        font-size: 1.3rem;
+    }
+    .hero-section .section-content{
+        flex-direction: column-reverse;
+    }
+    .hero-section .hero-details .buttons{
+        flex-direction: column;
+    }
+    .search-menu{
+        margin-top: 20px;
+    }
+
+    .search-menu .search-content{
+        flex-direction: column;
+    }
+    .search-menu .search-content .search-item{
+        gap: 5px;
+        flex-direction: column;
+    
+    }
+    .section-work .work-items .phone{
+        flex-direction: column;
+    }
+    .section-work .work-items .phone-img{
+        position: absolute;
+        top: 120rem;
+    }
+    .phone-left{
+        margin-top: 50rem;
+        text-align: center;
+    }
+    .phone-right{
+        text-align: center;
+    }
+    .work-lastheadding{
+        margin-top: 35px;
+    }
+    .section-benifite .benifite-content{
+        flex-direction: column;
+        gap: 40px;
+    }
+    .section-benifite .bc2{
+        flex-direction: column-reverse;
+    }
+    .footer-section .footer-content{
+        flex-direction: column;
+    }
+}
